@@ -18,6 +18,9 @@ We can convert these ports into analog TRS form, so they can be connected with T
   * COMBO ---> MIC port on spliter (mono). An adapter is required for direct connection to playback port.
   * Line in (dual)
 
+For combo port, an RC filter is required for isolating between hp out and mic in:
+![combo loopback](https://cloud.githubusercontent.com/assets/10491584/9751562/f61915ba-56d8-11e5-9a0b-e547fb1c9c61.png)
+
 ### Testing example
 * play and capture
   * playback though COMBO hp port, and capture from COMBO mic port:
