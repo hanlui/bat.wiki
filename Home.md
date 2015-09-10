@@ -1,5 +1,5 @@
 Welcome to the bat wiki!
-# Important
+# !!Important!!
 **Please notice that this repo is just a temperate version used by developer.
 For BAT official released version please access [BAT official repo](https://github.com/01org/bat) and [BAT official wiki](https://github.com/01org/bat/wiki). Thanks.**
 
