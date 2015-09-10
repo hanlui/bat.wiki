@@ -1,4 +1,8 @@
 Welcome to the bat wiki!
+# Important
+Please notice that this repo is just a temperate version used by developer.
+For BAT official released version please access [BAT official repo](https://github.com/01org/bat) and [BAT official wiki](https://github.com/01org/bat/wiki). Thanks.
+
 ## Introduction
 BAT (Basic Audio Tester) is a simple command line utility intended to automate audio driver and sound server QA testing with no human interaction. BAT works by playing an audio stream and capturing the same stream in either a digital or analog loop back. It then compares the captured stream to the original to determine if the test case passes or fails. BAT is intended to be part of the alsa-utils package found in most distributions and is intended for anyone developing audio driver or sound server software or firmware under Linux.
 
